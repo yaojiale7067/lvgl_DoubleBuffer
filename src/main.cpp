@@ -8,8 +8,8 @@ static const uint16_t screenWidth  = 320;
 static const uint16_t screenHeight = 240;
 static lv_disp_draw_buf_t disp_buf;
 //static lv_color_t buf[screenWidth*30];
-static lv_color_t* buf1 = (lv_color_t*)heap_caps_aligned_alloc(32, (screenHeight * screenWidth * 2) / 3, MALLOC_CAP_DMA);
-static lv_color_t* buf2 = (lv_color_t*)heap_caps_aligned_alloc(32, (screenHeight * screenWidth * 2) / 3, MALLOC_CAP_DMA);
+static lv_color_t* buf1 = (lv_color_t*)heap_caps_aligned_alloc(32, (screenHeight * screenWidth * 2) / 1, MALLOC_CAP_DMA);
+static lv_color_t* buf2 = (lv_color_t*)heap_caps_aligned_alloc(32, (screenHeight * screenWidth * 2) / 1, MALLOC_CAP_DMA);
 TFT_eSPI my_lcd = TFT_eSPI();
 
 #if USE_LV_LOG != 0
