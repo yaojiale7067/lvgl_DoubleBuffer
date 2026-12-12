@@ -94,11 +94,11 @@ void setup()
    // lv_obj_align( label, LV_ALIGN_CENTER, 0, 0 );
 
     // uncomment one of these demos
-    // lv_demo_widgets();            // OK
+     lv_demo_widgets();            // OK
     // lv_demo_benchmark();          // OK
     // lv_demo_keypad_encoder();     // works, but I haven't an encoder
     // lv_demo_music();              // NOK
-     lv_demo_stress();             // seems to be OK
+    // lv_demo_stress();             // seems to be OK
 }
 
 
